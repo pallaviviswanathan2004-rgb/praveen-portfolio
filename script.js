@@ -50,17 +50,6 @@ if (window.matchMedia("(hover: hover) and (pointer: fine)").matches &&
 const LINKEDIN_URL = "https://www.linkedin.com/in/praveen-k-283946276/";
 document.querySelectorAll("[data-linkedin]").forEach(link => link.href = LINKEDIN_URL);
 
-document.querySelector("#contactForm").addEventListener("submit", event => {
-  event.preventDefault();
-  const data = new FormData(event.currentTarget);
-  const recipient = "praveen.kumaran0409@gmail.com";
-  const subject = encodeURIComponent(`[Portfolio] ${data.get("subject")}`);
-  const body = encodeURIComponent(
-    `Name: ${data.get("name")}\nEmail: ${data.get("email")}\n\n${data.get("message")}`
-  );
-  document.querySelector("#formNote").textContent = "Your email app should open with the message ready to send.";
-  window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
-});
 
 
 // Show each project's full breakdown in a centered, scrollable modal.
