@@ -247,3 +247,8 @@
 /* SilkSaree ERP supplied project cover. */
 .project-visual.visual-silksaree{display:block;padding:0;background:#24102f;overflow:hidden;}
 .project-visual.visual-silksaree .project-cover-image{display:block;width:100%;height:100%;object-fit:cover;object-position:center center;}
+
+
+/* Customer Churn Prediction project cover */
+.project-visual.visual-churn{display:block;padding:0;background:#0b1b3d;overflow:hidden}
+.project-visual.visual-churn .project-cover-image{display:block;width:100%;height:100%;object-fit:cover;object-position:center center}

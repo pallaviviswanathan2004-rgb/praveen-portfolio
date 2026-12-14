@@ -56,3 +56,5 @@ Profile photo: `assets/Praveen-K-Profile.webp` (used in the homepage hero sectio
 
 ## SilkSaree ERP project gallery
 The project card uses `assets/project-evidence/silksaree-cover.webp` as its cover and exactly four evidence screenshots: dashboard, FlexiPricing, sales and billing, and production.
+
+Customer Churn Prediction update: cover image plus four project evidence screenshots (Predict, Neural Network, Fuzzy Logic, Results).
