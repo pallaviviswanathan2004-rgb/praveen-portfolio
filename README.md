@@ -14,8 +14,9 @@ A responsive, static portfolio built with plain HTML, CSS and JavaScript.
 - Contact: +91 6369350705, praveen.kumaran0409@gmail.com and nexuscubes26@gmail.com. The contact form uses the first email address.
 - Update skills to reflect only technologies you can confidently discuss.
 
-## Contact form
-The form uses a `mailto:` link, so it opens the visitor's configured email application. It does not store submissions. For a production form that submits without opening an email app, connect a form backend/service and update the submit handler in `script.js`.
+## Contact
+The contact section provides direct email and telephone links. It does not include a website message form or store visitor submissions.
+
 
 ## Deploy
 Upload the extracted folder to GitHub Pages, Netlify, or Vercel as a static site. No build step or package installation is required.
@@ -52,3 +53,6 @@ Upload the extracted folder to GitHub Pages, Netlify, or Vercel as a static site
 
 
 Profile photo: `assets/Praveen-K-Profile.webp` (used in the homepage hero section).
+
+## SilkSaree ERP project gallery
+The project card uses `assets/project-evidence/silksaree-cover.webp` as its cover and exactly four evidence screenshots: dashboard, FlexiPricing, sales and billing, and production.

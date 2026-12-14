@@ -1,4 +1,4 @@
-// Navigation, scroll reveals, subtle 3D tilt and email-based contact form.
+// Navigation, scroll reveals and subtle 3D card tilt.
 const menuButton = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 
