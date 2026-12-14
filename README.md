@@ -58,3 +58,5 @@ Profile photo: `assets/Praveen-K-Profile.webp` (used in the homepage hero sectio
 The project card uses `assets/project-evidence/silksaree-cover.webp` as its cover and exactly four evidence screenshots: dashboard, FlexiPricing, sales and billing, and production.
 
 Customer Churn Prediction update: cover image plus four project evidence screenshots (Predict, Neural Network, Fuzzy Logic, Results).
+
+Latest update (Version 12): Real-Time Air Pollution Monitoring has been moved to project position 5. Its cover and four supplied evidence images are included under assets/.
