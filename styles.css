@@ -271,3 +271,8 @@
 /* Scholarship Eligibility Analytics: use its supplied cover artwork without altering other project cards. */
 .project-scholarship .project-visual{height:auto;aspect-ratio:16/9;display:block;background:#f8f5e8;}
 .project-scholarship .scholarship-cover{display:block;width:100%;height:100%;object-fit:cover;object-position:center;}
+
+
+/* IoT-Based Home Automation supplied cover image; scoped to this project only. */
+.project-home-automation .project-visual.visual-home-automation{height:auto;aspect-ratio:16/9;display:block;padding:0;background:#fbf3df;overflow:hidden;}
+.project-home-automation .project-visual.visual-home-automation .project-cover-image{display:block;width:100%;height:100%;object-fit:cover;object-position:center;}
