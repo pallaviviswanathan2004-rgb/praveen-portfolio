@@ -261,3 +261,8 @@
 /* Facial Expression Detection cover follows the full-width project-cover treatment. */
 .project-visual.visual-facial-expression{display:block;padding:0;background:#0b1b3d;overflow:hidden}
 .project-visual.visual-facial-expression .project-cover-image{display:block;width:100%;height:100%;object-fit:cover;object-position:center center}
+
+
+/* Secure IoT project cover image */
+.project-visual.visual-secure-iot{display:block;padding:0;background:#e9edff;overflow:hidden}
+.project-visual.visual-secure-iot .project-cover-image{display:block;width:100%;height:100%;object-fit:cover;object-position:center center}
