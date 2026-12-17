@@ -26,18 +26,14 @@ Upload the extracted folder to GitHub Pages, Netlify, or Vercel as a static site
 1. **NEXUSCUBES** — Freelancing & Project Management Platform.
 2. **ScrapAircons** — Commercial Scrap & Appliance Pickup Management.
 3. **CertiChain** — Blockchain-Based Certificate Generation & Verification.
-4. **Farm2Fork** — Blockchain & Ml-Powered Food Adulteration Detection.
-5. **Weaver Management & Saree Production with FlexiPricing** — Silk Saree Erp & Dynamic Pricing.
-6. **Customer Churn Prediction in the Telecom Industry** — Hybrid Neuro-Fuzzy Prediction.
-7. **Secure IoT Attack Detection Using Multi-Model Learning** — Iot Network & Visual Threat Detection.
-8. **Scholarship Eligibility Analytics Using Hadoop** — Distributed Academic Data Processing.
-9. **MCP-Based Intelligent Assistant Tool** — Context-Aware Text, Code & Document Analysis.
-10. **Whisper-Based Speech Recognition & Multilingual Transcription System** — Speech-To-Text & Multilingual Processing.
+4. **Farm2Fork** — Blockchain & ML-Powered Food Adulteration Detection.
+5. **Real-Time Air Pollution Monitoring Using LoRa and ThingSpeak** — Long-Range Environmental Monitoring.
+6. **Facial Expression Detection System** — CNN-Based Emotion Classification.
+7. **Weaver Management & Saree Production with FlexiPricing** — Silk Saree ERP & Dynamic Pricing.
+8. **Customer Churn Prediction in the Telecom Industry** — Hybrid Neuro-Fuzzy Prediction.
+9. **Secure IoT Attack Detection Using Multi-Model Learning** — IoT Network & Visual Threat Detection.
+10. **Scholarship Eligibility Analytics Using Hadoop** — Distributed Academic Data Processing.
 11. **IoT-Based Home Automation System** — Smart Home Monitoring & Control.
-12. **AI in IoT Security: Detecting Device-Level Attacks** — Device-Level Iot Security.
-13. **Real-Time Air Pollution Monitoring Using LoRa and ThingSpeak** — Long-Range Environmental Monitoring.
-14. **Facial Expression Detection System** — Cnn-Based Emotion Classification.
-
 
 ## Technical toolkit
 - **Programming Languages:** Java · Python · JavaScript · C · C++
@@ -60,3 +56,7 @@ The project card uses `assets/project-evidence/silksaree-cover.webp` as its cove
 Customer Churn Prediction update: cover image plus four project evidence screenshots (Predict, Neural Network, Fuzzy Logic, Results).
 
 Latest update (Version 12): Real-Time Air Pollution Monitoring has been moved to project position 5. Its cover and four supplied evidence images are included under assets/.
+
+
+## Version 14 update
+Projects previously listed at positions 11, 12 and 14 were removed. The portfolio now contains 11 projects; all remaining projects and their evidence assets are preserved.
