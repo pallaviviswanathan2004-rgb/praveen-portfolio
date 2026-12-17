@@ -252,3 +252,12 @@
 /* Customer Churn Prediction project cover */
 .project-visual.visual-churn{display:block;padding:0;background:#0b1b3d;overflow:hidden}
 .project-visual.visual-churn .project-cover-image{display:block;width:100%;height:100%;object-fit:cover;object-position:center center}
+
+
+/* Keep Air Pollution Monitoring cover full-width and aligned like the other project covers. */
+.project-visual.visual-air-quality{display:block;padding:0;overflow:hidden}
+.project-visual.visual-air-quality .project-cover-image{display:block;width:100%;height:100%;object-fit:cover;object-position:center center}
+
+/* Facial Expression Detection cover follows the full-width project-cover treatment. */
+.project-visual.visual-facial-expression{display:block;padding:0;background:#0b1b3d;overflow:hidden}
+.project-visual.visual-facial-expression .project-cover-image{display:block;width:100%;height:100%;object-fit:cover;object-position:center center}
